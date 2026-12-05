@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mahmoud Khattab — Senior Collector</title>
+<meta name="description" content="Mahmoud Khattab, Senior Collector with 3+ years of experience in debt recovery, portfolio management and client negotiation. Cairo, Egypt.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #1f2227;
+    --bg-2: #262a30;
+    --line: #3a3f47;
+    --text: #f2f2ef;
+    --muted: #a3a8b0;
+    --accent: #d9c7a3;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'DM Sans', sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; text-decoration: none; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 28px; }
+
+  /* Nav */
+  nav { position: sticky; top: 0; z-index: 10; background: rgba(31,34,39,.85); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+  nav .wrap { display: flex; justify-content: space-between; align-items: center; height: 64px; }
+  .logo { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 18px; letter-spacing: -.3px; }
+  .logo span { color: var(--accent); }
+  .links { display: flex; gap: 28px; font-size: 14px; color: var(--muted); }
+  .links a:hover { color: var(--text); }
+
+  /* Hero */
+  .hero { padding: 72px 0 88px; }
+  .hero .wrap { display: grid; grid-template-columns: 1.15fr .85fr; gap: 64px; align-items: center; }
+  .eyebrow { font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: var(--accent); margin-bottom: 18px; display: flex; align-items: center; gap: 10px; }
+  .eyebrow::before { content: ""; width: 28px; height: 1px; background: var(--accent); }
+  h1 { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(44px, 6.5vw, 80px); line-height: .98; letter-spacing: -2px; }
+  .hero p.lead { font-size: 18px; color: var(--muted); max-width: 520px; margin: 26px 0 34px; }
+  .btns { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 13px 22px; border-radius: 999px; font-weight: 500; font-size: 15px; border: 1px solid var(--line); transition: .2s; }
+  .btn.primary { background: var(--text); color: var(--bg); border-color: var(--text); }
+  .btn.primary:hover { background: var(--accent); border-color: var(--accent); }
+  .btn:not(.primary):hover { border-color: var(--text); }
+  .photo { position: relative; }
+  .photo img { width: 100%; aspect-ratio: 4/5; object-fit: cover; object-position: 50% 20%; border-radius: 20px; display: block; }
+  .photo::after { content: ""; position: absolute; inset: 14px -14px -14px 14px; border: 1px solid var(--accent); border-radius: 20px; z-index: -1; }
+  .badge { position: absolute; left: -22px; bottom: 28px; background: var(--bg-2); border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px; display: flex; gap: 12px; align-items: center; box-shadow: 0 18px 40px rgba(0,0,0,.35); }
+  .dot { width: 9px; height: 9px; border-radius: 50%; background: #6fcf8f; box-shadow: 0 0 0 4px rgba(111,207,143,.18); }
+  .badge b { display: block; font-size: 14px; }
+  .badge small { color: var(--muted); font-size: 12px; }
+
+  /* Stats */
+  .stats { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .stats .wrap { display: grid; grid-template-columns: repeat(4, 1fr); }
+  .stat { padding: 34px 0; border-right: 1px solid var(--line); padding-left: 28px; }
+  .stat:first-child { padding-left: 0; }
+  .stat:last-child { border-right: 0; }
+  .stat .n { font-family: "Space Grotesk", sans-serif; font-size: 40px; font-weight: 700; letter-spacing: -1px; line-height: 1.15; margin-bottom: 6px; }
+  .stat .n.sm { font-size: 30px; line-height: 1.53; }
+  .stat .l { color: var(--muted); font-size: 14px; }
+
+  /* Sections */
+  section.block { padding: 96px 0; }
+  section.block + section.block { border-top: 1px solid var(--line); }
+  .block .wrap { display: grid; grid-template-columns: 260px 1fr; gap: 48px; }
+  .label { font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); padding-top: 8px; }
+  h2 { font-family: 'Space Grotesk', sans-serif; font-size: 34px; font-weight: 700; letter-spacing: -.8px; line-height: 1.2; margin-bottom: 20px; }
+  .about p { font-size: 18px; color: var(--muted); max-width: 680px; }
+  .about p + p { margin-top: 16px; }
+
+  /* Timeline */
+  .job { display: grid; grid-template-columns: 1fr auto; gap: 6px 24px; padding: 28px 0; border-bottom: 1px solid var(--line); }
+  .job:first-of-type { padding-top: 8px; }
+  .job:last-child { border-bottom: 0; }
+  .job h3 { font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 500; }
+  .job .co { color: var(--accent); font-size: 15px; grid-column: 1; }
+  .job .date { color: var(--muted); font-size: 14px; grid-row: 1; grid-column: 2; align-self: center; white-space: nowrap; }
+  .job p { grid-column: 1 / -1; color: var(--muted); margin-top: 8px; max-width: 720px; }
+  .tags { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .tag { font-size: 12.5px; padding: 5px 12px; border-radius: 999px; border: 1px solid var(--line); color: var(--text); }
+  .current { font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: var(--bg); background: var(--accent); padding: 2px 8px; border-radius: 4px; margin-left: 10px; vertical-align: middle; }
+
+  /* Skills */
+  .skills { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .skill { background: var(--bg-2); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; display: flex; align-items: center; gap: 14px; font-weight: 500; }
+  .skill svg { flex: none; color: var(--accent); }
+
+  /* Cards */
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .card { background: var(--bg-2); border: 1px solid var(--line); border-radius: 16px; padding: 24px; }
+  .card .k { font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--accent); margin-bottom: 14px; }
+  .card h4 { font-family: 'Space Grotesk', sans-serif; font-size: 19px; font-weight: 500; margin-bottom: 6px; }
+  .card p { color: var(--muted); font-size: 14.5px; }
+  .lang { display: flex; justify-content: space-between; margin-top: 10px; font-size: 15px; }
+  .lang span:last-child { color: var(--muted); }
+  .bar { height: 4px; background: var(--line); border-radius: 4px; margin-top: 6px; overflow: hidden; }
+  .bar i { display: block; height: 100%; background: var(--accent); }
+
+  /* Contact */
+  .contact { background: var(--text); color: var(--bg); padding: 96px 0; }
+  .contact h2 { font-size: clamp(36px, 5vw, 60px); letter-spacing: -1.5px; line-height: 1.05; margin-bottom: 36px; max-width: 760px; }
+  .contact-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .c-item { border: 1px solid #cfcfca; border-radius: 16px; padding: 20px; transition: .2s; display: block; }
+  a.c-item:hover { background: var(--bg); color: var(--text); border-color: var(--bg); }
+  .c-item small { display: block; font-size: 12px; text-transform: uppercase; letter-spacing: 1.5px; opacity: .6; margin-bottom: 8px; }
+  .c-item b { font-weight: 500; font-size: 15.5px; word-break: break-word; }
+  footer { background: var(--text); color: #6b6f76; font-size: 13px; padding: 0 0 36px; }
+  footer .wrap { border-top: 1px solid #d6d6d1; padding-top: 24px; display: flex; justify-content: space-between; }
+
+  /* Reveal */
+  .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+
+  @media (max-width: 900px) {
+    .hero .wrap, .block .wrap { grid-template-columns: 1fr; gap: 36px; }
+    .photo { max-width: 420px; }
+    .badge { left: 12px; }
+    .stats .wrap { grid-template-columns: repeat(2, 1fr); }
+    .stat { padding-left: 0 !important; border-right: 0; }
+    .cards, .contact-grid { grid-template-columns: 1fr 1fr; }
+    .links { display: none; }
+  }
+  @media (max-width: 560px) {
+    .skills, .cards, .contact-grid { grid-template-columns: 1fr; }
+    .job { grid-template-columns: 1fr; }
+    .job .date { grid-row: auto; grid-column: 1; }
+    section.block, .contact { padding: 64px 0; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#top" class="logo">Mahmoud<span>.</span></a>
+    <div class="links">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a href="Mahmoud-Khattab-CV.pdf" download class="btn" style="padding:8px 16px;font-size:14px">Download CV</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Senior Collector · Cairo, Egypt</div>
+      <h1>Mahmoud<br>Khattab</h1>
+      <p class="lead">I recover debt and manage portfolios for banks and telecom clients. Clear negotiation and close follow-up bring delinquency down and protect the client relationship.</p>
+      <div class="btns">
+        <a href="mailto:mahmoudkhattab436@gmail.com" class="btn primary">Get in touch →</a>
+        <a href="https://www.linkedin.com/in/mahmoud-khattab-1b1b283b9/" target="_blank" rel="noopener" class="btn">LinkedIn</a>
+        <a href="Mahmoud-Khattab-CV.pdf" download class="btn">Download CV</a>
+      </div>
+    </div>
+    <div class="photo reveal">
+      <img src="photo.webp" alt="Portrait of Mahmoud Khattab">
+      <div class="badge">
+        <span class="dot"></span>
+        <div><b>Open to opportunities</b><small>Senior Collector roles</small></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="stats">
+  <div class="wrap">
+    <div class="stat reveal"><div class="n">3+</div><div class="l">Years in collections</div></div>
+    <div class="stat reveal"><div class="n">5</div><div class="l">Companies</div></div>
+    <div class="stat reveal"><div class="n sm">Bank &amp; Telecom</div><div class="l">ADIB Bank · Du Telecommunication</div></div>
+    <div class="stat reveal"><div class="n">2</div><div class="l">Languages</div></div>
+  </div>
+</div>
+
+<section class="block about" id="about">
+  <div class="wrap">
+    <div class="label">01 — About</div>
+    <div class="reveal">
+      <h2>Collections expertise backed by a law degree and data skills.</h2>
+      <p>Senior Collector with 3+ years of experience in debt recovery, portfolio management, and client negotiation, delivering strong collection performance and reducing delinquency.</p>
+      <p>I'm looking for a Senior Collector role where I can use my analytical skills to make financial recovery more efficient.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="experience">
+  <div class="wrap">
+    <div class="label">02 — Experience</div>
+    <div>
+      <h2 class="reveal">Where I've worked</h2>
+
+      <div class="job reveal">
+        <h3>Credit Control Specialist</h3>
+        <span class="date">03/2026 – 06/2026</span>
+        <span class="co">Green Lines Group</span>
+        <p>Managed customer accounts, monitored outstanding payments, and ensured timely debt recovery while maintaining strong client relationships.</p>
+        <div class="tags"><span class="tag">Credit control</span><span class="tag">Account management</span><span class="tag">Debt recovery</span></div>
+      </div>
+
+      <div class="job reveal">
+        <h3>Senior Collector</h3>
+        <span class="date">08/2024 – 03/2026</span>
+        <span class="co">Creditors Management Solutions</span>
+        <p>Worked as a Senior Collector handling the Du Telecommunication portfolio.</p>
+        <div class="tags"><span class="tag">Du Telecommunication</span><span class="tag">Portfolio management</span></div>
+      </div>
+
+      <div class="job reveal">
+        <h3>Collector</h3>
+        <span class="date">11/2023 – 08/2024</span>
+        <span class="co">Al Wasl International Group</span>
+        <p>Handled the ADIB Bank and Du Telecommunication portfolios, along with credit and control work for the bank.</p>
+        <div class="tags"><span class="tag">ADIB Bank</span><span class="tag">Du Telecommunication</span><span class="tag">Credit &amp; control</span></div>
+      </div>
+
+      <div class="job reveal">
+        <h3>Sales Representative</h3>
+        <span class="date">04/2023 – 11/2023</span>
+        <span class="co">Vodafone</span>
+        <p>Gained hands-on experience in customer service, sales techniques, and achieving targets in a fast-paced environment.</p>
+        <div class="tags"><span class="tag">Sales</span><span class="tag">Customer service</span><span class="tag">Targets</span></div>
+      </div>
+
+      <div class="job reveal">
+        <h3>Call Center Representative</h3>
+        <span class="date">02/2018 – 01/2020</span>
+        <span class="co">Etisalat Egypt</span>
+        <p>Handled customer calls, answered inquiries, and resolved customer issues professionally.</p>
+        <div class="tags"><span class="tag">Customer service</span><span class="tag">Call handling</span><span class="tag">Problem solving</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="skills">
+  <div class="wrap">
+    <div class="label">03 — Skills</div>
+    <div>
+      <h2 class="reveal">What I bring</h2>
+      <div class="skills">
+        <div class="skill reveal"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Negotiation &amp; Persuasion</div>
+        <div class="skill reveal"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Client Relationship Management</div>
+        <div class="skill reveal"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>CRM Systems Handling</div>
+        <div class="skill reveal"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Microsoft Excel &amp; Reporting</div>
+        <div class="skill reveal"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Leadership</div>
+        <div class="skill reveal"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Problem Solving</div>
+        <div class="skill reveal"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Communication Skills</div>
+        <div class="skill reveal"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Data Entry</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="education">
+  <div class="wrap">
+    <div class="label">04 — Education</div>
+    <div>
+      <h2 class="reveal">Education &amp; languages</h2>
+      <div class="cards">
+        <div class="card reveal">
+          <div class="k">Degree · 2018–2021</div>
+          <h4>Faculty of Law</h4>
+          <p>Al Menia University. Grade: Very Good.</p>
+        </div>
+        <div class="card reveal">
+          <div class="k">Course</div>
+          <h4>Data Analysis</h4>
+          <p>Eraa Soft. Hands-on data visualization, reporting and dataset analysis with modern analytical tools.</p>
+        </div>
+        <div class="card reveal">
+          <div class="k">Languages</div>
+          <div class="lang"><span>Arabic</span><span>Native</span></div>
+          <div class="bar"><i style="width:100%"></i></div>
+          <div class="lang"><span>English</span><span>Very Good</span></div>
+          <div class="bar"><i style="width:80%"></i></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2 class="reveal">Let's talk about your next collections role.</h2>
+    <div class="contact-grid">
+      <a class="c-item reveal" href="mailto:mahmoudkhattab436@gmail.com"><small>Email</small><b>mahmoudkhattab436@gmail.com</b></a>
+      <a class="c-item reveal" href="tel:+201031828834"><small>Phone</small><b>(+20) 1031828834</b></a>
+      <a class="c-item reveal" href="https://www.linkedin.com/in/mahmoud-khattab-1b1b283b9/" target="_blank" rel="noopener"><small>LinkedIn</small><b>Mahmoud Khattab</b></a>
+      <div class="c-item reveal"><small>Location</small><b>Cairo, Egypt · Military service completed</b></div>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="wrap"><span>© 2026 Mahmoud Khattab</span><a href="#top">Back to top ↑</a></div>
+</footer>
+
+<script>
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
